@@ -24,7 +24,6 @@ https://docs.unity3d.com/kr/530/Manual/SmartMerge.html
 
 ```
 git mergetool
-```
 
 UnityYAML이 처리하지 못하는 부분이 반드시 생기게 되는데 (eg. 단순한 text 변경 등..)  
 이걸 Meld 를 이용하여 해결해 준다.
