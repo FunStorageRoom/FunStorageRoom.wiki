@@ -22,8 +22,9 @@ https://docs.unity3d.com/kr/530/Manual/SmartMerge.html
 위 코드를 local의 .git/config 에 추가해준다.  
 그러고 merge 후 conflict 발생 시, CLI에서 다음 명령어를 사용하면 된다.
 
-
+```
 git mergetool
+```
 
 UnityYAML이 처리하지 못하는 부분이 반드시 생기게 되는데 (eg. 단순한 text 변경 등..)  
 이걸 Meld 를 이용하여 해결해 준다.
