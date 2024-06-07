@@ -25,6 +25,7 @@ https://docs.unity3d.com/kr/530/Manual/SmartMerge.html
 UnityYAML이 처리하지 못하는 부분이 반드시 생기게 되는데 (eg. 단순한 text 변경 등..)  
 이걸 Meld 를 이용하여 해결해 준다. 설치를 해 주고 (경로는 기본값으로 하는것 추천)  
 사용하는 UnityYAML 이 있는 폴더(Tool) 의 mergespecfile.txt 을 수정해준다. 사진처럼 수정해주면 된다.  
+
 ![image](https://github.com/FunStorageRoom/FunStorageRoom/assets/55565839/3b973362-f51b-4369-ada9-6da48c1a0732)
 
 설정이 완료되면, UnityYAML이 해결하지 못하는 Conflict가 감지되면 설정한 경로의 Meld가 자동으로 실행된다.  
