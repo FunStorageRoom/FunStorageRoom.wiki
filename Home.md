@@ -30,7 +30,7 @@ UnityYAML이 처리하지 못하는 부분이 반드시 생기게 되는데 (eg.
 설정이 완료되면, UnityYAML이 해결하지 못하는 Conflict가 감지되면 설정한 경로의 Meld가 자동으로 실행된다.  
 이제 그 Meld에서 Conflict를 손수 해결해 주면 된다.
 
-##사용법
+## 사용법
 merge 후 conflict 발생 시, CLI에서 다음 명령어를 사용하면 된다.
 
 ```
