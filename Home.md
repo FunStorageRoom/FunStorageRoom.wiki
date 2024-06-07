@@ -46,5 +46,5 @@ git mergetool
 ```
 git add .
 git commit
-git push origin [우리는 Develop]
+git push
 ```
