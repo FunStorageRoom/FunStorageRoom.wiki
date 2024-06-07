@@ -11,6 +11,7 @@ Unity는 YAML 파일을 사용한다. (Yet Another Markup Language) scene files,
 다음 경로의 유니티 공식 문서를 참고할것.  
 https://docs.unity3d.com/kr/530/Manual/SmartMerge.html
 
+UnityYAML은 우리의 Unity 폴더 안에 이미 존재한다. 해당 exe 파일의 경로를 잘 찾아서 (eg. 내 경로 "C:\Program Files\Unity\Hub\Editor\2022.3.26f1\Editor\Data\Tools\UnityYAMLMerge.exe") 아래에 잘 넣어주면 된다.
 ```
 [merge]  
   tool = unityyamlmerge
