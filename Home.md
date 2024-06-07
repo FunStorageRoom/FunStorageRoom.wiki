@@ -12,12 +12,12 @@ Unity는 YAML 파일을 사용한다. (Yet Another Markup Language) scene files,
 https://docs.unity3d.com/kr/530/Manual/SmartMerge.html
 
 ```
-[merge]
-        tool = unityyamlmerge
+[merge]  
+> tool = unityyamlmerge
 
-        [mergetool "unityyamlmerge"]
-        trustExitCode = false
-        cmd = '<path to UnityYAMLMerge>' merge -p "$BASE" "$REMOTE" "$LOCAL" "$MERGED"```
+[mergetool "unityyamlmerge"]  
+> trustExitCode = false
+> cmd = '<path to UnityYAMLMerge>' merge -p "$BASE" "$REMOTE" "$LOCAL" "$MERGED"```
 위 코드를 local의 .git/config 에 추가해준다.  
 그러고 merge 후 conflict 발생 시, CLI에서 다음 명령어를 사용하면 된다.
 ```
