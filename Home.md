@@ -4,7 +4,7 @@ Welcome to the FunStorageRoom wiki!
 
 ## Overview
 
-Unity는 YAML 파일을 사용한다. (Yet Another Markup Language) scene files, prefab files, 그리고 기타 types of assets.
+Unity는 YAML 파일을 사용한다. (Yet Another Markup Language) scene files, prefab files, 그리고 기타 types of assets.  
 형상 관리 시에 UnityYAML 을 사용하면 유니티 병합 시 일반적으로 나오는 Conflict 들을 자동으로 머지할 수 있다.
 
 ## 사용법
